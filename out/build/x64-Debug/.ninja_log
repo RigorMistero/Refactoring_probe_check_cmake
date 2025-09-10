@@ -1,0 +1,13 @@
+# ninja log v6
+63	1503	7792253828251302	CMakeFiles/cmake_not_easier_project.dir/Quadrangle.cpp.obj	a3c15932000d98e7
+97	1551	7792253828591471	CMakeFiles/cmake_not_easier_project.dir/Rhomb.cpp.obj	2d72c6e3119c7870
+28	1559	7792253827916086	CMakeFiles/cmake_not_easier_project.dir/Equilateral_Triangle.cpp.obj	f8cf164b28246287
+51	1567	7792253828146128	CMakeFiles/cmake_not_easier_project.dir/Parallelogram.cpp.obj	7f319454c81bf288
+9	1576	7792253827719236	CMakeFiles/cmake_not_easier_project.dir/Refactoring_probe_check.cpp.obj	990c3bfccb605acf
+85	1636	7792253828481338	CMakeFiles/cmake_not_easier_project.dir/Rectangular_Triangle.cpp.obj	68fa131fb87126e2
+107	1683	7792253828701356	CMakeFiles/cmake_not_easier_project.dir/Square.cpp.obj	952c78dbf84770bb
+18	1690	7792253827812546	CMakeFiles/cmake_not_easier_project.dir/Figure.cpp.obj	87c009363d027d45
+75	1714	7792253828381331	CMakeFiles/cmake_not_easier_project.dir/Rectangle.cpp.obj	5762f20adf6b38d3
+39	1769	7792253828016099	CMakeFiles/cmake_not_easier_project.dir/Isosceles_Triangle.cpp.obj	957ceaa99eec1c86
+1509	2391	7792253842720961	CMakeFiles/cmake_not_easier_project.dir/Triangle.cpp.obj	3cfdd8db814cdd17
+2392	2904	7792253851543779	cmake_not_easier_project.exe	75d14683dd41b330
